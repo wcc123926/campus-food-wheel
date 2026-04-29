@@ -34,6 +34,8 @@ function Wheel({ dishes, rotation, isSpinning }) {
 
   return (
     <div className="wheel-container">
+      <div className="wheel-outer-ring"></div>
+      
       <div className="wheel-pointer">
         <div className="pointer-triangle"></div>
       </div>
@@ -76,17 +78,18 @@ function Wheel({ dishes, rotation, isSpinning }) {
               <div
                 style={{
                   position: 'absolute',
-                  top: '8px',
+                  top: '10px',
                   left: '50%',
                   transform: 'translateX(-50%)',
                   fontSize: fontSize,
                   fontWeight: '600',
                   color: textColor,
-                  textShadow: '0 1px 2px rgba(0,0,0,0.2)',
-                  maxWidth: '80px',
+                  textShadow: '0 1px 3px rgba(0,0,0,0.5)',
+                  maxWidth: '75px',
                   whiteSpace: 'nowrap',
                   overflow: 'hidden',
-                  textOverflow: 'ellipsis'
+                  textOverflow: 'ellipsis',
+                  letterSpacing: '0.5px'
                 }}
               >
                 {dish.name}
