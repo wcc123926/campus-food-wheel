@@ -219,7 +219,7 @@ function App() {
         </div>
       </div>
 
-      <div className="card" style={{ marginTop: '30px' }}>
+      <div className="card bottom-card">
         <div className="tab-buttons">
           <button 
             className={`tab-btn ${activeTab === 'dishes' ? 'active' : ''}`}
